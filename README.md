@@ -1,1 +1,0 @@
-# jami-blue-garden
